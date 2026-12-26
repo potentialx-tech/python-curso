@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Portal de reportes</title>
+</head>
+<body>
+  <h1>Portal de reportes</h1>
+  <form id="entrar">
+    <label>Usuario <input name="usuario"></label>
+    <label>Contraseña <input name="clave" type="password"></label>
+    <button>Entrar</button>
+  </form>
+  <p id="error" hidden>Usuario o contraseña incorrectos</p>
+  <script>
+    // Portal de práctica: las credenciales de prueba son demo / demo123
+    document.getElementById("entrar").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const f = e.target;
+      if (f.usuario.value === "demo" && f.clave.value === "demo123") {
+        location.href = "reportes.html";
+      } else {
+        document.getElementById("error").hidden = false;
+      }
+    });
+  </script>
+</body>
+</html>

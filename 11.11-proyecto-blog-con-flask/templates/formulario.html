@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block contenido %}
+<h1>{% if entrada %}Editar entrada{% else %}Nueva entrada{% endif %}</h1>
+<form method="post">
+  <label>Título
+    <input name="titulo" value="{{ entrada.titulo if entrada }}">
+  </label>
+  <label>Texto
+    <textarea name="texto">{{ entrada.texto if entrada }}</textarea>
+  </label>
+  <button>Guardar</button>
+</form>
+{% endblock %}

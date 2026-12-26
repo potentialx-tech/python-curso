@@ -1,0 +1,7 @@
+Te paso el diseño de un programa pequeño en Python 3 (está abajo).
+Todavía NO escribas el programa. Solo propón pruebas con pytest para las cuatro funciones,
+en un archivo test_cuentas.py que importe de cuentas.py.
+Incluye casos normales, los límites y los errores que pide el diseño.
+Usa nombres en español.
+
+<pega aquí diseno.md>

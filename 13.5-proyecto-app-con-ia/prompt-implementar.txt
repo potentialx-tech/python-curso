@@ -1,0 +1,5 @@
+Ahora escribe cuentas.py siguiendo el diseño al pie de la letra, para que pasen estas pruebas.
+- Python 3, solo la librería estándar.
+- Gasto es una dataclass que valida sus datos en __post_init__.
+- No cambies las pruebas.
+- Al final, un bloque if __name__ == "__main__": con un ejemplo de cuatro amigos.

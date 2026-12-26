@@ -1,0 +1,5 @@
+Corrida REAL del 2026-12-17 (claude -p, claude-haiku-5-5, sin CLAUDE.md, carpeta vacía) para el video 13.5:
+test_cuentas.py = la propuesta de pruebas de la IA (41 pruebas); cuentas.py = su primera versión (pasa 41 de 41).
+diseno.md = el diseño con las dos decisiones que la IA tomó sola y el alumno anota al final.
+Conversación completa en guiones/python/es/13.5-proyecto-app-con-ia/respuestas-ia/.
+La versión con el error de // (versiones/cuentas_primera_version.py) ya no se usa en el video: ninguna IA real lo cometió (haiku, sonnet, opus).

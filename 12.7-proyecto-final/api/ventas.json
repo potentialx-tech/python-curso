@@ -1,0 +1,15 @@
+{
+  "semana": "2026-06-22",
+  "total_semana_pasada": 41200,
+  "ventas": [
+    {"sucursal": "Centro", "producto": "Café", "unidades": 160, "precio": 45},
+    {"sucursal": "Centro", "producto": "Pan", "unidades": 230, "precio": 18},
+    {"sucursal": "Centro", "producto": "Pastel", "unidades": 10, "precio": 320},
+    {"sucursal": "Norte", "producto": "Café", "unidades": 205, "precio": 45},
+    {"sucursal": "Norte", "producto": "Pan", "unidades": 290, "precio": 18},
+    {"sucursal": "Norte", "producto": "Pastel", "unidades": 14, "precio": 320},
+    {"sucursal": "Sur", "producto": "Café", "unidades": 128, "precio": 45},
+    {"sucursal": "Sur", "producto": "Pan", "unidades": 186, "precio": 18},
+    {"sucursal": "Sur", "producto": "Pastel", "unidades": 8, "precio": 320}
+  ]
+}

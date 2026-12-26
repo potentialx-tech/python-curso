@@ -1,0 +1,13 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mini-conversor"
+version = "0.1.0"
+description = "Conversiones sencillas de unidades"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+convierte = "mini_conversor.cli:main"

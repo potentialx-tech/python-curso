@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block contenido %}
+<h1>Mi blog</h1>
+{% for entrada in entradas %}
+{% set enlace = url_for('ver', id_entrada=entrada.id) %}
+<p><a href="{{ enlace }}">{{ entrada.titulo }}</a></p>
+{% else %}
+<p>Todavía no hay entradas.</p>
+{% endfor %}
+{% endblock %}

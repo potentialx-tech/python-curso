@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Portal de reportes · Reportes</title>
+</head>
+<body>
+  <h1>Reportes</h1>
+  <p id="cargando">Cargando…</p>
+  <div id="zona"></div>
+  <script>
+    const PEDIDOS = {
+      octubre: [["1041", "Ana Torres", "entregado"], ["1042", "Bruno Díaz", "entregado"],
+                ["1043", "Carla Ruiz", "en camino"]],
+      noviembre: [["1101", "Diego Mora", "entregado"], ["1102", "Elena Castro", "en camino"]],
+    };
+    // El formulario llega tarde a propósito, como en un portal lento
+    setTimeout(() => {
+      document.getElementById("cargando").remove();
+      document.getElementById("zona").innerHTML = `
+        <label>Mes <select id="mes">
+          <option value="octubre">Octubre</option>
+          <option value="noviembre">Noviembre</option>
+        </select></label>
+        <button id="descargar">Descargar reporte</button>`;
+      document.getElementById("descargar").addEventListener("click", () => {
+        const mes = document.getElementById("mes").value;
+        const filas = [["pedido", "cliente", "estado"], ...PEDIDOS[mes]];
+        const csv = filas.map((f) => f.join(",")).join("\n") + "\n";
+        const enlace = document.createElement("a");
+        enlace.href = URL.createObjectURL(new Blob([csv], {type: "text/csv"}));
+        enlace.download = `reporte-${mes}.csv`;
+        enlace.click();
+      });
+    }, 800);
+  </script>
+</body>
+</html>

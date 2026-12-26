@@ -1,0 +1,6 @@
+Había una vez un gato que quería aprender Python.
+Cada noche, el gato leía un capítulo del curso.
+Leía sobre listas, sobre funciones y sobre módulos.
+Una noche, el gato escribió su primer programa:
+un programa que contaba las palabras de un cuento.
+Y el cuento que contó fue este, el cuento del gato.

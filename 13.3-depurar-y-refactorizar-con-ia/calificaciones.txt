@@ -1,0 +1,6 @@
+Ana,9
+Luis,8
+Ana,10
+Marta,
+Luis,7
+Marta,6

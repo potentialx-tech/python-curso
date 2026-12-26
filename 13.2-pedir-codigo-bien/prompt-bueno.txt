@@ -1,0 +1,18 @@
+Estoy escribiendo un programa en Python 3, solo con la librería estándar.
+Los usuarios escriben su teléfono como quieren y necesito guardarlos todos igual.
+
+Escribe la función normalizar_telefono(texto: str) -> str.
+- Un teléfono válido tiene 10 dígitos.
+- Ignora espacios, guiones, puntos y paréntesis.
+- Si empieza con +52 o 52 y quedan 12 dígitos, quita el 52.
+- Regresa el número así: "55 1234 5678".
+- Si no queda un número válido, lanza ValueError con un mensaje claro.
+
+Ejemplos:
+"(55) 1234-5678"   -> "55 1234 5678"
+"55.1234.5678"     -> "55 1234 5678"
+"+52 55 1234 5678" -> "55 1234 5678"
+"1234"             -> ValueError
+
+Escribe también las pruebas con pytest en un archivo aparte, test_telefonos.py.
+Antes del código, dime en una o dos frases qué vas a hacer.

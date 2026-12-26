@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Mis libros</title>
+</head>
+<body>
+  <h1>Mis libros</h1>
+  <ul>
+    {% for libro in libros %}
+    <li>{{ libro.titulo }}, de {{ libro.autor }}</li>
+    {% endfor %}
+  </ul>
+  <a href="/saludo/Ana">Saludar a Ana</a>
+</body>
+</html>
